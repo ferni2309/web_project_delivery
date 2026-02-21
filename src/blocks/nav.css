@@ -1,0 +1,29 @@
+.nav {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.nav__links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav__link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.nav__link:hover {
+  color: #ffe600;
+}
+
+/* Responsive ajustes */
+@media (max-width: 768px) {
+.nav__links {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

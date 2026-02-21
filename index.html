@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Delivery App</title>
+    <link rel="stylesheet" href="./src/page/index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Noto+Serif:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <img class="header__logo" src="./src/images/yoDeliverylogo.png" alt="Delivery Logo" />
+        <nav class="nav">
+          <ul class="nav__links">
+            <li><a class="nav__link" href="#" id="btn-registro">Registro</a></li>
+            <li><a class="nav__link" href="#" id="btn-login">Iniciar Sesión</a></li>
+            <li><a class="nav__link" href="#footer">Contactos</a></li>
+            <li><a href="privacidad.html" class="nav__link">Políticas de Privacidad</a></li>
+          </ul>
+          <button id="toggle-theme" class="theme-button">🌙</button>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div class="hero__content">
+          <h1 class="hero__title">Tu comida favorita, directo a tu puerta</h1>
+          <p class="hero__subtitle">Rápido, fácil y seguro. Regístrate y empieza a ordenar hoy mismo.</p>
+          <a href="#" id="btn-comenzar" class="hero__button">Comenzar</a>
+        </div>
+      </section>
+
+      <footer class="footer" id="footer">
+        <div class="footer__content">
+          <a href="https://wa.me/message/WKRTZS6XS575E1" class="footer__enlace"><img class="footer__logo" src="./src/images/yoDeliverylogo.png" alt="logo" />"Haz tu pedido aquí"</a>
+          <div class="footer__social">
+            <h3 class="footer__social-heading">Redes Sociales</h3>
+            <ul class="footer__list">
+              <li><a href="#" class="footer__social-link">Facebook</a></li>
+              <li><a href="#" class="footer__social-link">Instagram</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer__copyright">&copy; 2026 Fernando Orozco Rodríguez</p>
+      </footer>
+    </div>
+
+    <!-- Modales FUERA de .page -->
+    <div id="modal-registro" class="modal hidden">
+      <div class="modal__content">
+        <span class="modal__close" id="close-registro">&times;</span>
+        <form id="registro-form" class="form">
+          <h2 class="form__title">Registro</h2>
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" required />
+          <label for="apellido">Apellido:</label>
+          <input type="text" id="apellido" name="apellido" required />
+          <label for="telefono">Teléfono:</label>
+          <input type="tel" id="telefono" name="telefono" required />
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" name="email" required />
+          <label for="contraseña">Contraseña:</label>
+          <input type="password" id="contraseña" name="contraseña" required />
+          <button type="submit">Registrarse</button>
+        </form>
+      </div>
+    </div>
+
+    <div id="modal-login" class="modal hidden">
+      <div class="modal__content">
+        <span class="modal__close" id="close-login">&times;</span>
+        <form id="inicio-sesion-form" class="form">
+          <h2 class="form__title">Iniciar Sesión</h2>
+          <label for="email-login">E-mail:</label>
+          <input type="email" id="email-login" name="email" required />
+          <label for="contraseña-login">Contraseña:</label>
+          <input type="password" id="contraseña-login" name="contraseña" required />
+          <button type="submit">Entrar</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="./src/page/index.js"></script>
+  </body>
+</html>
